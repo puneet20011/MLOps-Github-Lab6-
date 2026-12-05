@@ -1,0 +1,30 @@
+name: monitoring
+on: [push, pull_request]
+jobs:
+  test-and-monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Unit + integration tests
+        run: pytest -v
+      - name: Build batches and train model
+        run: |
+          python -m src.simulate
+          python -m src.train
+      - name: Monitoring report for all weeks
+        run: python -m src.monitor
+      - name: Drift gate on the normal week (must pass)
+        run: python -m src.monitor --batch week_1 --gate
+      - name: Drift gate on the broken week (must fail)
+        run: |
+          if python -m src.monitor --batch week_2 --gate; then
+            echo "expected the gate to block week_2"; exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidently-reports
+          path: reports/

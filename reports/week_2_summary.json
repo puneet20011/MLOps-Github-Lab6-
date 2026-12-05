@@ -1,0 +1,25 @@
+{
+  "week": "week_2",
+  "rows": 2000,
+  "status": "ALERT",
+  "reasons": [
+    "model got worse: MAE up 143% vs launch week"
+  ],
+  "drift_share": 0.125,
+  "drifted_columns": [
+    "MedInc"
+  ],
+  "drift_scores": {
+    "MedInc": 0.977,
+    "HouseAge": 0.017,
+    "AveRooms": 0.045,
+    "AveBedrms": 0.035,
+    "Population": 0.023,
+    "AveOccup": 0.021,
+    "Latitude": 0.015,
+    "Longitude": 0.022
+  },
+  "reference_mae": 0.356,
+  "current_mae": 0.865,
+  "mae_change": 1.427
+}

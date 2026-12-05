@@ -1,0 +1,21 @@
+{
+  "week": "week_1",
+  "rows": 2000,
+  "status": "OK",
+  "reasons": [],
+  "drift_share": 0.0,
+  "drifted_columns": [],
+  "drift_scores": {
+    "MedInc": 0.056,
+    "HouseAge": 0.015,
+    "AveRooms": 0.036,
+    "AveBedrms": 0.039,
+    "Population": 0.042,
+    "AveOccup": 0.021,
+    "Latitude": 0.032,
+    "Longitude": 0.029
+  },
+  "reference_mae": 0.356,
+  "current_mae": 0.348,
+  "mae_change": -0.023
+}

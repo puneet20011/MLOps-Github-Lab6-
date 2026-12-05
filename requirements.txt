@@ -1,0 +1,7 @@
+evidently==0.7.23
+# evidently 0.7.x does not work with pandas 3 (ImportError on import)
+pandas==2.3.3
+numpy==2.5.5
+scikit-learn==1.9.1
+joblib==1.6.0
+pytest==9.2.0

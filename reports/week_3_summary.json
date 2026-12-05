@@ -1,0 +1,32 @@
+{
+  "week": "week_3",
+  "rows": 842,
+  "status": "ALERT",
+  "reasons": [
+    "data drift: 8 of 8 features drifted (AveBedrms, AveOccup, AveRooms, HouseAge, Latitude, Longitude, MedInc, Population)"
+  ],
+  "drift_share": 1.0,
+  "drifted_columns": [
+    "AveBedrms",
+    "AveOccup",
+    "AveRooms",
+    "HouseAge",
+    "Latitude",
+    "Longitude",
+    "MedInc",
+    "Population"
+  ],
+  "drift_scores": {
+    "MedInc": 0.317,
+    "HouseAge": 0.266,
+    "AveRooms": 0.244,
+    "AveBedrms": 0.173,
+    "Population": 0.21,
+    "AveOccup": 0.14,
+    "Latitude": 1.545,
+    "Longitude": 1.148
+  },
+  "reference_mae": 0.356,
+  "current_mae": 0.297,
+  "mae_change": -0.166
+}
