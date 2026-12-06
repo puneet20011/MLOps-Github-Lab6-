@@ -1,4 +1,4 @@
-# MLOps Lab 6: Model Monitoring with Evidently AI
+# MLOps Lab 6: Model Monitoring with Evidently AI 
 
 Based on [`Labs/Data_Labs/Data_Monitoring/Evidently_AI`](https://github.com/raminmohammadi/MLOps/tree/main/Labs/Data_Labs/Data_Monitoring/Evidently_AI) from the course repo.
 
